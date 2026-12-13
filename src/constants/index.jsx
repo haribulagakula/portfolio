@@ -232,3 +232,34 @@ export const CONTACT = {
   phone: "+1-404-960-2496",
   email: "haribulagakula@gmail.com",
 };
+
+export const CERTIFICATIONS = [
+  {
+    title: "IBM FileNet P8 Developer",
+    issuer: "IBM",
+    year: "2019",
+  },
+  {
+    title: "IBM Certified Solution Designer – Case Manager V5.2.1",
+    issuer: "IBM",
+    year: "2019",
+  },
+  {
+    title: "Microsoft Certified: Azure Fundamentals",
+    issuer: "Microsoft",
+    year: "2021",
+  },
+  {
+    title: "IBM Automation Practitioner & Compass",
+    issuer: "IBM",
+    year: "2021",
+  },
+  {
+    title: "Building AI Skills with Microsoft Copilot & Prompt Engineering",
+    issuer: "LinkedIn Learning / Microsoft",
+    year: "2026",
+  },
+];
+
+export const RECOMMENDATION = {
+  quote:

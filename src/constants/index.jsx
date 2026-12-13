@@ -263,3 +263,7 @@ export const CERTIFICATIONS = [
 
 export const RECOMMENDATION = {
   quote:
+    "I rarely come across real talents who stand out like Hari. I had the pleasure of working with him for a year at ABFRL across several project teams. His ability to handle multiple projects simultaneously dramatically increased our team's productivity—and no matter how tense a meeting was, he made sure everyone left with a smile.",
+  author: "Saichand J.",
+  context: "Colleague • Aditya Birla Fashion & Retail (ABFRL) Engagement",
+};

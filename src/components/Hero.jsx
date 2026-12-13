@@ -33,7 +33,7 @@ const Hero = () => {
               animate="visible"
               className="bg-gradient-to-r from-cyan-300 via-slate-300 to-purple-400 bg-clip-text text-2xl lg:text-3xl font-medium tracking-tight text-transparent"
             >
-              Senior IBM FileNet, ICN, Case Manager &amp; Business Automation Workflow (BAW) Engineer
+              Assistant Vice President & Senior ECM/BPM Engineer — IBM FileNet, ICN & Enterprise Automation
             </motion.span>
 
             <motion.p

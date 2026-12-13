@@ -6,7 +6,6 @@ export const ABOUT_TEXT = `I specialize in architecting and delivering end-to-en
 
 Beyond hands-on development and performance tuning using ACCE, FEM, and Case Builder, I partner directly with business and compliance stakeholders to translate operational bottlenecks into scalable technical architectures—while mentoring engineering teams on IBM FileNet, ICN, Case Manager, and BAW best practices.`;
 
-
 export const EXPERIENCES = [
   {
     year: "May 2025 - Present",

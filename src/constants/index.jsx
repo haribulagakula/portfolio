@@ -2,7 +2,10 @@ import project1 from "../assets/projects/project-1.png";
 
 export const HERO_CONTENT = `Senior ECM and Workflow Engineer with 11+ years of experience delivering secure, compliant, and scalable document management ecosystems across Fortune 500 financial services and healthcare enterprises. Specialized in end-to-end solution architecture, custom IBM Content Navigator (ICN) plug-ins, and high-throughput workflow automation leveraging IBM FileNet P8, CMOD, Case Manager, and IBM BAW.`;
 
-export const ABOUT_TEXT = `I specialize in designing and delivering end-to-end enterprise content and workflow solutions across the full software development lifecycle. My core technical expertise includes developing custom IBM Content Navigator (ICN) plug-ins, External Data Services (EDS), custom Dojo widgets, and SOAP/REST integrations deployed on WebSphere and Red Hat OpenShift. Beyond hands-on architecture and performance tuning using ACCE, FEM, and Case Builder, I partner directly with business stakeholders to translate complex compliance and operational workflows into scalable technical solutions—and mentor engineering teams on FileNet, ICN, ICM, and IBM BAW best practices.`;
+export const ABOUT_TEXT = `I specialize in architecting and delivering end-to-end enterprise content and workflow platforms across the full software development lifecycle. My technical focus includes building custom IBM Content Navigator (ICN) plug-ins, External Data Services (EDS), custom Dojo widgets, and resilient SOAP/REST integrations deployed on IBM WebSphere and Red Hat OpenShift.
+
+Beyond hands-on development and performance tuning using ACCE, FEM, and Case Builder, I partner directly with business and compliance stakeholders to translate operational bottlenecks into scalable technical architectures—while mentoring engineering teams on IBM FileNet, ICN, Case Manager, and BAW best practices.`;
+
 
 export const EXPERIENCES = [
   {

@@ -12,7 +12,7 @@ const Navbar = () => {
             </div>
           </div>
           <span className="hidden sm:inline text-sm font-semibold tracking-widest text-neutral-300 group-hover:text-white transition">
-            SRIHARI<span className="text-cyan-400">BULAGAKULA</span>
+            SRIHARI<span className="text-cyan-400"> BULAGAKULA</span>
           </span>
         </a>
       </div>
